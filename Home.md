@@ -1,4 +1,5 @@
-you seem like a nice dude. i know this, because you bothered to click on wiki. i hope to utilise this page to put some content that would help you a bit more. however, right now, all i have is sry, to disappoint. but, again, i don't think it's that boring to read my text. is it? in case you're still reading this, i must say, you're even a nicer dude than i originally thought.
+# oh hey, hello there!
+this is me again, mr. caveman.  just wanted to say that you seem like a nice dude. i know this, because you bothered to click on wiki. i hope to utilise this page to put some content that would help you a bit more. however, right now, all i have is sry, to disappoint. but, again, i don't think it's that boring to read my text. is it? in case you're still reading this, i must say, you're even a nicer dude than i originally thought.
 
 i was thinking to put my btc address here to collect donations, but since you're such a nice dude who decided to read all this text, i chose to not put my btc address, because, let's admit it, if you're so nice, it's me who should pay you, so the fact that i didn't get your donations would amount as a negative donation? so i guess this means that i effectively paid you for being so nice? yup. this is caveman maths right there.
 
